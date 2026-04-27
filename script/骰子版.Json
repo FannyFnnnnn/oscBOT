@@ -1,0 +1,32 @@
+
+
+
+{
+  "id": 212,
+  "name": "骰子版",
+  "variants": [
+    {
+      "variant_id": "212-1",
+      "image": "account/212-1-1.png",
+      "buttons": [
+        {"text": "🎲創建對戰", "type": "callback", "data": "create_dice"},
+        {"text": "🚫黑單查詢", "type": "callback", "data": "check_blacklist"},
+        {"text": "📈歷史戰績", "type": "callback", "data": "history"},
+        {"text": "📃規則說明", "type": "callback", "data": "rules"}
+      ],
+      "text": "🎲 歡迎來到骰子娛樂場\n\n支援單場、五場連戰、包台半小時三種遊戲模式。\n支援雙人、三人、五人競賽三種人數配對。\n支援單豹、紅黑單雙、骰子牛牛三種娛樂方式。\n\n這裡每場會收取下注籌碼的10%作為公積金。\n集滿100就發紅包給各位夥伴們進行搶紅包遊戲！\n\n下注多多、紅包自然就多多囉！！\n請各位踴躍參加 🎲"
+    },
+    {
+      "variant_id": "212-2",
+      "image": "account/212-1-1.png",
+      "buttons": [
+        {"text": "🎲創建對戰", "type": "callback", "data": "create_dice"},
+        {"text": "🚫黑單查詢", "type": "callback", "data": "check_blacklist"},
+        {"text": "📈歷史戰績", "type": "callback", "data": "history"},
+        {"text": "📃規則說明", "type": "callback", "data": "rules"}
+      ],
+      "text": "🎲 歡迎來到骰子娛樂場 🎲\n\n🕹️ 遊戲模式\n模式：單場 | 五場 | 計時\n人數：雙人 | 三人 | 五人\n玩法：單顆 | 紅黑 | 牛牛\n\n🧧 紅包回饋機制\n每場僅收取下注額 10% 作為公積金！\n獎勵群組搶紅包滿 100 公積金即開！\n麻煩各位踴躍參加 下注越多，紅包越多！ 🎲"
+    }
+  ]
+}
+

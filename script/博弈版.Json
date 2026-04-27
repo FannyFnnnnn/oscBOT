@@ -1,0 +1,39 @@
+
+
+
+{
+  "id": 6,
+  "name": "博彩版",
+  "variants": [
+    {
+      "variant_id": "6-1",
+      "image": "account/6-1-1.png",
+      "buttons": [
+        {"text": "📔帳號註冊", "url": "https://t.me/KooTinLBoT"},
+        {"text": "⬇️遊戲下載", "url": "https://t.me/KooTinLBoT"},
+        {"text": "👤聯繫客服", "url": "https://t.me/osc_168"}
+      ],
+      "text": "⚡️首儲50%優惠｜最高領200U ⚡️\n\n📌 領取方式\n完成首次USDT儲值 → 點【立即申請】即可領取\n\n⚠️ 注意事項\n1️⃣ 未申請前不可下注（下注即失去資格）\n2️⃣ 已申請但未到帳 → 直接聯繫客服處理\n3️⃣ 活動最終解釋權歸平台所有\n\n⚡️ 平台優勢 ⚡️\n\n😀 免實名・免綁定・隨時提領\n😀 大額資金可當天到帳\n😀  24H 專人客服在線"
+    },
+    {
+      "variant_id": "6-2",
+      "image": "account/6-2-1.png",
+      "buttons": [
+        {"text": "📔帳號註冊", "url": "https://t.me/KooTinLBoT"},
+        {"text": "⬇️遊戲下載", "url": "https://t.me/KooTinLBoT"},
+        {"text": "👤聯繫客服", "url": "https://t.me/osc_168"}
+      ],
+      "text": "✨免实名认证\n✨不限定IP全球皆可遊玩\n✨USDT秒进秒出\n✨上千款游戏任君挑选\n✨24H专业客服在线服务\n✨目前开放USDT/ABA（信用卡即将上市）\n\n⚡️洗码达标可享会员专属好礼🎁⚡️\n✔️天天返水最高享有1.5%\n\n⚡️ 认准唯一总代理伯乐 点击连结注册领好礼\n\n🔗注册连结：https://www.osc168.com/#/?superid=JF8431&introducer=JF8431\n（注册须知：必须将注册连结复制下来后，使用浏览器开启将会跳转到注册画面，可使用底下的LINE、Gmail、TG注册，完成后请先将游戏帐号提供给我，再进行注册即可享有首储优惠🔥🔥）\n💸即刻加入OSC，带你天天赚爆USDT\n\n😀专属总代理：@vvvip_gmb"
+    },
+    {
+      "variant_id": "6-3",
+      "image": "account/6-3-1.MOV",
+      "buttons": [
+        {"text": "📔帳號註冊", "url": "https://t.me/KooTinLBoT"},
+        {"text": "⬇️遊戲下載", "url": "https://t.me/KooTinLBoT"},
+        {"text": "👤聯繫客服", "url": "https://t.me/osc_168"}
+      ],
+      "text": "OSC娱乐城|TG好友变现计画ǔ只需发布限动·\n即可流量变现\n挑战月人10000USDT收入\n\n依据好友数与流量表现评估报价\n无需经验・门檻极低\n\n✅公司提供完整素材\n✅免费赠送TG会员资源\n✅个人号/商家/频道皆可合作\n\n每日仅需10秒・轻松增加被动收人\n招商联系@OSCNOVAS\n只要有飞机好友就能賺钱喔！\n后台联系记得报伯乐介绍的！"
+    }
+  ]
+}

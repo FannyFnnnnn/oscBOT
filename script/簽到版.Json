@@ -1,0 +1,57 @@
+
+{
+  "id": 4,
+  "name": "簽到版",
+  "variants": [
+    {
+      "variant_id": "4-1",
+      "image": "account/4-1-1.png",
+      "buttons": [
+        {"text": "📆今日簽到", "type": "callback", "data": "do_signin"},
+        {"text": "🎲幸運輪盤", "type": "callback", "data": "spin_wheel"},
+        {"text": "👤個人詳情", "type": "callback", "data": "profile"}
+      ],
+      "text": "🌟 每日簽到，好禮轉不停！\n\n每日登入領點數，連續簽到積分多更多\n每滿 20 積分，即可轉動輪盤乙次\n\n⚠️ 斷簽歸零：記得天天來，中斷一天積分重算\n👇 點擊底部按鈕即可簽到\n\n• 獲取積分請至：📅 簽到版\n• 獲取最新聊天：📰 聊天版\n━━━━━━━━━━━━━━\n⚠️ 資訊繁雜，請自行甄別內容真偽！"
+    },
+    {
+      "variant_id": "4-2",
+      "image": "account/4-2-1.png",
+      "buttons": [
+        {"text": "📆今日簽到", "type": "callback", "data": "do_signin"},
+        {"text": "🎲幸運輪盤", "type": "callback", "data": "spin_wheel"},
+        {"text": "👤個人詳情", "type": "callback", "data": "profile"}
+      ],
+      "text": "🎯 簽到獎勵說明：\n🔹 每日登入：領取基礎積分。\n🔹 連續加成：連續簽到天數越多，積分獲取速度越快。\n🔹 轉盤兌換：累積滿 20 積分，即可觸發轉盤機制，獎項包含「USDT 體驗金」、「會員加成」、「免手續費券」。\n\n⚠️ 紀律提示：\n本系統採取「斷簽歸零制」，若中斷一天，積分累計將重置，請務必養成每日報到習慣！\n\n👇 現在就開始累積您的積分"
+    },
+    {
+      "variant_id": "4-3",
+      "image": "account/4-3-1.png",
+      "buttons": [
+        {"text": "📆今日簽到", "type": "callback", "data": "do_signin"},
+        {"text": "🎲幸運輪盤", "type": "callback", "data": "spin_wheel"},
+        {"text": "👤個人詳情", "type": "callback", "data": "profile"}
+      ],
+      "text": "🔥 每日一簽，USDT 轉出來！\n\n嘿！今天簽到了嗎？別讓您的專屬福利流失了！\n積分不只是數字，它是您在台水群的專屬戰力指標。\n\n🎁 簽到福利包：\n\n連續簽到獎勵疊加，讓您的點數飛速增長。\n\n積分滿 20，轉盤獎池隨機開獎，天天都有小確幸！"
+    },
+    {
+      "variant_id": "4-4",
+      "image": "account/4-4-1.png",
+      "buttons": [
+        {"text": "📆今日簽到", "type": "callback", "data": "do_signin"},
+        {"text": "🎲幸運輪盤", "type": "callback", "data": "spin_wheel"},
+        {"text": "👤個人詳情", "type": "callback", "data": "profile"}
+      ],
+      "text": "💎 積分權益：\n\n累積機制：每日簽到領取積分，連簽天數越長，積分權重越高。\n\n兌換權限：積分達 20 分，即可參與「幸運輪盤」，解鎖 USDT 體驗金、免手續費券等核心福利。\n\n⚠️ 溫馨提示：本系統採用嚴格的「斷簽清零」制，為了您的積分權益，請每日準時報到。"
+    },
+    {
+      "variant_id": "4-5",
+      "image": "account/4-5-1.png",
+      "buttons": [
+        {"text": "📆今日簽到", "type": "callback", "data": "do_signin"},
+        {"text": "🎲幸運輪盤", "type": "callback", "data": "spin_wheel"},
+        {"text": "👤個人詳情", "type": "callback", "data": "profile"}
+      ],
+      "text": "📢 快訊！今日幸運輪盤獎池已更新！\n\n別人已經在領獎，你還在等什麼？只要動動手指簽到，下一個中獎的就是你！\n\n🎰 轉動您的夢想：\n一次簽到，累積積分；滿 20 點，開啟輪盤！\n運氣來了，擋也擋不住！連續簽到越久，手氣越旺，獎勵越肥！\n\n🚫 不要讓您的積分歸零！\n一旦斷簽，昨日種種皆成空。天天簽到，將福利鎖在口袋裡！\n\n👇 現在就搶佔您的獲獎名額"
+    }
+  ]
+}

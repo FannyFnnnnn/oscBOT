@@ -1,0 +1,121 @@
+{
+  "topics": [
+    {
+      "id": 357,
+      "name": "廣告版",
+      "rotation_interval_hours": 1,
+      "messages": [
+        {
+          "text": "<b>鄭重申明・廣告請私訊版主天樂・否則一律劃除・嚴重者禁言！！誤鎖請洽版主天樂解鎖</b>\n<b>任何業務周題及資金相園非群組擔保一概不認！！目前沒錢沒園係授權分支線√</b>\n\n1.沒錢沒關系·哥做台水養妳3.0\n2.沒錢沒關系·哥做車隊養你1.0\n3.沒錢沒關系·哥用資源養你1.0\n4.沒錢沒關系·姊做通訊養你1.0\n5.沒錢沒關系·姊做幣商養你1.0\n6.沒錢沒關系·姊做精聊（擔保）養你1.0\n7.沒錢沒關系·姊搞制毒養你2.0\n8.沒錢沒關系·姊做食品養你1.0\n9.沒錢沒關系·姊賣果凍養你1.0\n10.越南大船即將入港圖\n\n<b>每日不定期抽獎USDT禮物會員體驗金等・贊助詩聯熱群主24小時在線</b>",
+          "buttons": [
+            {"text": "📞我要上廣", "url": "https://t.me/Fanny891010"},
+            {"text": "📊廣告統整", "type": "callback", "data": "ad_summary"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "聊天版",
+      "rotation_interval_hours": 1,
+      "messages": [
+        {
+          "text": "1️⃣ 關注官方人機：台水養你 🔰群管 ☻\n2️⃣ 回群進行簽到：台水養你 🔰簽到版\n3️⃣ 點擊解除限制：即可回到本群聊天版聊天\n\n🚫 聊天版塊嚴禁事項：\n• 嚴禁未經許可的私發廣告或導流連結。\n• 涉及詐騙、造謠或惡意攻擊者，直接封禁。\n• ☻ 轉帳交易請務必先與主帳 8755009995 通話確認，切勿私下匯款。\n\n• 獲取積分請至：📅 簽到版\n• 獲取最新聊天：📰 聊天版\n━━━━━━━━━━━━━\n⚠️ 資訊繁雜，請自行甄別內容真偽！",
+          "buttons": [
+            {"text": "🔰聯絡版主", "url": "https://t.me/Fanny891010"},
+            {"text": "📢廣告投放", "url": "https://t.me/Fanny891010"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "簽到版",
+      "rotation_interval_hours": 1,
+      "messages": [
+        {
+          "text": "🌟 驗證成功！請先幫我關注頻道後！\n每日簽到，好禮轉不停！\n每日登入領點數，連續簽到積分多更多\n每滿 20 積分，即可轉動輪盤乙次\n⚠️ 斷簽歸零：記得天天來，中斷一天積分重算\n👇 點擊按鈕即可簽到",
+          "buttons": [
+            {"text": "➕關注頻道", "url": "https://t.me/OSC_SmartChannel"},
+            {"text": "🗯️前往簽到", "type": "callback", "data": "goto_checkin"},
+            {"text": "📵申請解封", "type": "callback", "data": "apply_unban"},
+            {"text": "👤聯繫專人", "url": "https://t.me/Fanny891010"}
+          ]
+        },
+        {
+          "text": "🔰 台水群簽到系統 🔰\n\n📆 每日簽到領取 1-3 點積分\n🎯 滿 20 積分可轉動幸運輪盤\n💰 輪盤獎品包含 USDT、點數、會員體驗金\n\n⚡️ 連續簽到獎勵：\n• 1-4 日：每次 1 點\n• 5-6 日：每次 2 點\n• 7 日以上：每次 3 點\n\n👇 立即簽到開始累積積分！",
+          "buttons": [
+            {"text": "📆今日簽到", "type": "callback", "data": "do_signin"},
+            {"text": "🎯幸運輪盤", "type": "callback", "data": "spin_wheel"},
+            {"text": "👤個人詳情", "type": "callback", "data": "profile"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "博彩版",
+      "rotation_interval_hours": 1,
+      "messages": [
+        {
+          "text": "⚡️首儲50%優惠｜最高領200U ⚡️\n\n📌 領取方式\n完成首次USDT儲值 → 點【立即申請】即可領取\n\n⚠️ 注意事項\n1️⃣ 未申請前不可下注（下注即失去資格）\n2️⃣ 已申請但未到帳 → 直接聯繫客服處理\n3️⃣ 活動最終解釋權歸平台所有\n\n⚡️ 平台優勢 ⚡️\n😀 免實名・免綁定・隨時提領\n😀 大額資金可當天到帳\n😀 24H 專人客服在線",
+          "buttons": [
+            {"text": "🎰帳號註冊", "url": "https://supr.link/C5Jxc"},
+            {"text": "👤聯繫客服", "url": "https://t.me/osc_168"},
+            {"text": "🍎蘋果下載", "url": "https://www.osc168.com/app/ios.mobileconfig"},
+            {"text": "🤖安卓下載", "url": "https://www.osc168.com/app/android.apk"}
+          ]
+        },
+        {
+          "text": "🎰 OSC 娛樂城 🎰\n\n✅ 體育博彩・電子遊戲・真人視訊\n✅ 秒存秒提・24小時客服\n✅ 新會員首存 50% 返利\n\n📢 邀請好友賺佣金：\n邀請好友註冊並投注，您可獲得好友投注額的佣金返利！\n\n👇 立即註冊開始遊戲！",
+          "buttons": [
+            {"text": "📝註冊帳號", "url": "https://www.osc168.com/#/register?superid=JF8431&introducer=JF8431"},
+            {"text": "💰充值中心", "url": "https://www.osc168.com/#/deposit?superid=JF8431&introducer=JF8431"},
+            {"text": "💳提現中心", "url": "https://www.osc168.com/#/withdraw?superid=JF8431&introducer=JF8431"},
+            {"text": "📢優惠活動", "url": "https://www.osc168.com/#/activity?superid=JF8431&introducer=JF8431"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 212,
+      "name": "骰子版",
+      "rotation_interval_hours": 1,
+      "messages": [
+        {
+          "text": "🎲 歡迎來到骰子娛樂場 🎲\n\n🕹️ 遊戲模式\n模式：單場 | 五場 | 計時\n人數：雙人 | 三人 | 五人\n玩法：單顆 | 紅黑 | 牛牛\n\n🧧 紅包回饋機制\n每場僅收取下注額 10% 作為公積金！\n獎勵群組搶紅包滿 100 公積金即開！\n麻煩各位踴躍參加 下注越多，紅包越多！ 🎲",
+          "buttons": [
+            {"text": "🎲創建對站", "type": "callback", "data": "create_game"},
+            {"text": "🚫黑單查詢", "type": "callback", "data": "blacklist"},
+            {"text": "📊歷史戰績", "type": "callback", "data": "history"},
+            {"text": "🏁規則說明", "type": "callback", "data": "rules"}
+          ]
+        },
+        {
+          "text": "🎲 骰子遊戲規則 🎲\n\n📌 遊戲模式\n• 🎲單場遊戲 - 單場對決\n• 🎲五場連戰 - 五場連戰\n• 🎲包台半小時 - 30分鐘無限對戰\n\n📌 遊戲人數\n• 2️⃣雙人遊戲\n• 👪三人遊戲\n• 🤸‍♂️五人遊戲\n\n📌 娛樂方式\n• 🎲單顆大小 - 比大或比小\n• 💣紅黑單雙 - 紅黑單雙猜測\n• 🐮骰子牛牛 - 經典牛牛玩法\n\n💰 收款地址：<code>your_usdt_wallet_address</code>\n\n這裡每場會收取下注籌碼的10%作為公積金。",
+          "buttons": [
+            {"text": "🎲創建對站", "type": "callback", "data": "create_game"},
+            {"text": "📊歷史戰績", "type": "callback", "data": "history"},
+            {"text": "🚫黑單查詢", "type": "callback", "data": "blacklist"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 390,
+      "name": "黑單版",
+      "rotation_interval_hours": 1,
+      "messages": [
+        {
+          "text": "<b>全網通緝骰子黑名單</b>\n\n⚫@aaa_123567（十七）\n⚫@Apple_0857（傑森）\n⚫@qp_528888（九尾）\n⚫@wealth_77777（與世無爭）\n⚫@gogo8857（武松打老虎）\n⚫@iamdicegod （骰子大神）\n⚫@tangyuett （唐月）\n⚫@ggg86969（花）\n⚫@japi168888（焦皮）\n\n<i>如有不認識擔心害怕請上押遊戲結束在下發贏錢金額</i>",
+          "buttons": [
+            {"text": "🎲創建對站", "type": "callback", "data": "create_game"},
+            {"text": "🚫黑單查詢", "type": "callback", "data": "blacklist"},
+            {"text": "📊歷史戰績", "type": "callback", "data": "history"},
+            {"text": "🏁規則說明", "type": "callback", "data": "rules"}
+          ]
+        }
+      ]
+    }
+  ]
+}

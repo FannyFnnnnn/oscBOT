@@ -1,0 +1,49 @@
+{
+  "button_mappings": [
+
+
+    {"button_text": "📆今日簽到", "callback_data": "do_signin", "handler": "do_signin_callback"},
+    {"button_text": "🎲幸運輪盤", "callback_data": "spin_wheel", "handler": "spin_wheel_callback"},
+    {"button_text": "👤個人詳情", "callback_data": "profile", "handler": "profile_callback"},
+    {"button_text": "✈️前往簽到", "callback_data": "signin", "handler": "signin_callback"},
+
+
+    {"button_text": "🎰進入遊戲", "web_app": "https://www.osc168.com/#/?superid=JF8431&introducer=JF8431"},
+    {"button_text": "📝註冊帳號", "web_app": "https://www.osc168.com/#/register?superid=JF8431&introducer=JF8431"},
+    {"button_text": "🔗綁定帳號", "callback_data": "bind_account", "handler": "bind_account_callback"},
+    {"button_text": "💰充值中心", "web_app": "https://www.osc168.com/#/deposit?superid=JF8431&introducer=JF8431"},
+    {"button_text": "💳提現中心", "web_app": "https://www.osc168.com/#/withdraw?superid=JF8431&introducer=JF8431"},
+    {"button_text": "📢優惠活動", "web_app": "https://www.osc168.com/#/activity?superid=JF8431&introducer=JF8431"},
+
+
+    {"button_text": "📋呼叫菜單", "callback_data": "call_menu", "handler": "call_menu_callback"},
+    {"button_text": "📋我的賬戶", "callback_data": "my_account", "handler": "my_account_callback"},
+    {"button_text": "💌邀請好友", "callback_data": "invite_friends", "handler": "invite_friends_callback"},
+    {"button_text": "🔙返回主選單", "callback_data": "back_to_main", "handler": "back_to_main_callback"},
+
+
+    {"button_text": "🎲創建對戰", "callback_data": "create_dice", "handler": "create_dice_callback"},
+    {"button_text": "🚫黑單查詢", "callback_data": "check_blacklist", "handler": "check_blacklist_callback"},
+    {"button_text": "📈歷史戰績", "callback_data": "history", "handler": "history_callback"},
+    {"button_text": "📃規則說明", "callback_data": "rules", "handler": "rules_callback"},
+    {"button_text": "🚩轉動輪盤", "callback_data": "spin_wheel", "handler": "spin_wheel_callback"},
+
+
+    {"button_text": "⬅️返回上頁", "callback_data": "back", "handler": "back_callback"},
+
+
+    {"button_text": "🗯️來去聊天", "url": "https://t.me/Taiwan_Games/2"},
+    {"button_text": "🗯️解除限制", "url": "https://t.me/Taiwan_Games/2"},
+    {"button_text": "🔰前往驗證", "url": "https://t.me/KooTinLBoT"},
+    {"button_text": "🔰聯絡版主", "url": "https://t.me/KTLL_vip"},
+    {"button_text": "🚩廣告投放", "url": "https://t.me/vvvip_gmb"},
+    {"button_text": "📔帳號註冊", "url": "https://t.me/KooTinLBoT"},
+    {"button_text": "⬇️遊戲下載", "url": "https://t.me/KooTinLBoT"},
+    {"button_text": "👤聯繫客服", "url": "https://t.me/osc_168"},
+    {"button_text": "👤專人客服", "url": "https://t.me/osc_168"},
+    {"button_text": "📢關注頻道", "url": "https://t.me/OSC_SmartChannel"},
+    {"button_text": "📢關注群組", "url": "https://t.me/Taiwan_Games"},
+    {"button_text": "🍎蘋果下載", "url": "https://www.osc168.com/app/ios.mobileconfig"},
+    {"button_text": "🤖安卓下載", "url": "https://www.osc168.com/app/android.apk"}
+  ]
+}
